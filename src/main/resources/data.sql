@@ -1,0 +1,4 @@
+INSERT INTO account (id, label, balance_cents) VALUES
+    ('00000000-0000-0000-0000-000000000001', 'Demo checking', 25000),
+    ('00000000-0000-0000-0000-000000000002', 'Demo savings', 10000)
+ON CONFLICT DO NOTHING;
